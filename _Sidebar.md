@@ -7,4 +7,4 @@
    * [Command Line](https://github.com/uds-helms/PROPORES/wiki/Command-Line)
    * [Graphical User Interface](https://github.com/uds-helms/PROPORES/wiki/Graphical-User-Interface)
    * [Options and Parameters](https://github.com/uds-helms/PROPORES/wiki/Options-and-Parameters)
-4. Problem Solving
+4. [Problem Solving](https://github.com/uds-helms/PROPORES/wiki/Problem-Solving)
