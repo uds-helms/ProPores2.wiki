@@ -1,9 +1,9 @@
 ## Run Commands
 At least one of these is required for execution on the command line.
 
-**pore-id:** Identifies all pores in a given protein PDB file, and for each pore generates a tab-separated file with lining residues and a pseudo PDB file with the empty space within the pore. The pseudo PDB file can be used for visualising the pore together with the protein.
+**Pore ID [pore-id]:** Identifies all pores in a given protein PDB file, and for each pore generates a tab-separated file with lining residues and a pseudo PDB file with the empty space within the pore. The pseudo PDB file can be used for visualising the pore together with the protein.
 
-**axis-trace:** Run pore/cavity axis determination.
+**Axis Trace [axis-trace]:** Run pore/cavity axis determination.
 
 **gate-open:** Run gate-open for neighbouring pores/cavities.
 
@@ -51,7 +51,7 @@ At least one of these is required for execution on the command line.
                               'classical' amino acids) from ATOM records. HETATM records are
                               unaffected by this setting. [default: false]
 ## Pore-ID options
-  -b <decimal>                Grid box length in Angstrom (= resolution). [default: 1.0]
+**Resolution [-b <decimal>]:** Pore ID places the protein on a 3D grid. The resolution specifies the length of a single grid box. The smaller the resolution value, the more fine-grained the computed pores, but also the potentially longer the required runtime. The unit is Ångström and the default value is 1.0 Å.
 
   -s <decimal>                Solvent radius in Angstrom. [default: 1.2]
 
