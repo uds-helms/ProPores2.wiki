@@ -29,7 +29,7 @@ chmod +x propores
 ```
 
 ### Step 5: Install Python 3 (Optional)
-If you want to use the graphical user interface or use batch processing, install Python3 with the packages `tkinter` and `pyyaml`. To do so, 
+If you want to use the graphical user interface or use batch processing, install Python3 with the packages `tkinter` and `pyyaml`. To do so, run the following commands:
    ```
    sudo apt-get update
    sudo apt-get install python3
