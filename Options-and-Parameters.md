@@ -82,30 +82,20 @@ The default behaviour is to output files for axis trace and gate open.
 **Input directory [-td \<path>]:** Path to a directory with one or more axis trace input files from a previous Pore ID run with enabled "axis trace preparation". Only needed if axis trace is not run together with pore ID.
 
 ## Gate-open options
-  -ct <decimal>               Van der Waals radius overlap tolerance (clash tolerance) for rotamer
-                              generation in Angstrom. Lowering the clash tolerance can substantially
-                              speed up the gate-open runtime, but too low values can also eliminate
-                              all potential rotamers. [default: 0.75]
+**Clash tolerance [-ct \<decimal>]:** Van der Waals radius overlap tolerance (clash tolerance) for rotamer generation in Ångstrom. Lowering the clash tolerance can substantially speed up the gate-open runtime, but too low values can also eliminate all potential rotamers. The default value is 0.75 Å.
 
-  -gs <path>                  Path to a file with information for opening the gate between a single
-                              pair of two pores/cavities. Only needed if gate-open is not run
-                              together with pore ID. [default: none]
+**Single input file [-gs \<path>]:** Path to a single gate open input file from a previous Pore ID run with enabled "gate opening preparation".Only needed if gate-open is not run together with pore ID.
 
-  -gd <path>                  Path to a directory with file(s) with information for opening the gate
-                              between a single pair of two pores/cavities. Only needed if gate-open
-                              is not run together with pore ID. [default: none]
+**Input directory [-gd \<path>]:** Path to a directory with one or more gate open input files from a previous Pore ID run with enabled "gate opening preparation". Only needed if gate-open is not run together with pore ID.
 
-  --rotamers <path>           Custom path to the rotamer library. [default: none]
+**Rotamer library [--rotamers \<path>]:** Running gate opening requires a library of viable rotamer conformations for each standard amino acid. PROPORES comes with a rotamer library that it will try to automatically load. This settings can be used to set the path manually, in case the library was saved in a different location or was renamed, or PROPORES is unable to find it for other reasons.
 
-  --difficulty <number>       Filter gates by their (potential) difficulty
+**Gate difficulty [--difficulty \<number>]:** Some amino acids only have a small number of possible rotamers, while others have over 10,000. Depending on the number of residues in the gate and the number of possible rotamers of each gate residue, opening the gate can be very fast or take a long time. This setting allows to skip gates that are likely to take a long time to compute.
+```
+0: try to open all gates
+1: skip very time intensive gates
+2: skip potentially time intensive gates
+```
+The default behaviour is to try opening all gates.
 
-                              0: try to open all gates
-
-                              1: skip very time intensive gates
-
-                              2: skip potentially time intensive gates
-
-                              [default: try top open all gates]
-
-  --re-estimate               Re-estimate the difficulty after rotamers have been checked for
-                              collisions before applying the difficulty threshold. [default: false]
+**Re-estimate difficulty [--re-estimate]:** If enabled, the estimated difficulty of potential gates is re-assessed after all rotamers have been generated and clashes with the rest of the protein have been eliminated, thus leaving a potentially much reduced number of possible rotamer combinations. By default this is disabled.
