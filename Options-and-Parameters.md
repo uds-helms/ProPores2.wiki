@@ -17,20 +17,14 @@ PDB and pseudo-PDB files can be visualised with PDB-viewers such as Chimera or P
 ## General options
   -h, --help                  Show this help message.
 
-  --name <string>             Name for the output sub-directory and all output files. [default: PDB
-                              name]
+**Result name [--name \<string>]:** Name of the result sub-directory as well as prefix of all output files. If the field is left blank, the name of the input protein PDB file is automatically used. Example: If the input PDB file is "example_data/1EA5.pdb", then this defaults to "1EA5". If the result directory is "results/", all results will be written to "results/1EA5/".
 
-  --h-atom <number>           Filter H atoms in the PDB:
-
-                              0: keep all H atoms
-
-                              1: remove all H atoms
-
-                              2: remove only H atoms in ATOM records
-
-                              3: remove only H atoms in HETATM records
-
-                              [default: keep all H atoms]
+**Hydrogen processing [--h-atom \<number>]:** This setting allows to fine-tune how hydrogen atoms should be dealt with when reading in the input protein file, and can distinguish between hydrogen atoms in PDB protein atom records (ATOM) and hydrogen atoms in non-protein atom records (HETATM). The options are:
+* 0: keep all H atoms
+* 1: remove all H atoms
+* 2: remove only H atoms in ATOM records
+* 3: remove only H atoms in HETATM records
+The default behaviour is to keep all hydrogen atoms.
 
   --hetero <number>           Filter HETATM records in the PDB:
 
