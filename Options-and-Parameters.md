@@ -8,11 +8,11 @@ At least one of these is required for execution on the command line.
 **Gate Opening [gate-open]:** Rotates the shared lining residues of two neighbouring pores in an effort to open the gate between them as much as possible. The result is a PDB file of the entire protein with the rotated residues.
 
 ## Required
-  -i <path>                   Path to the input PDB file.
+**PDB input file [-i \<path>]:**  Required file with protein information such as IDs, names and coordinates of atoms and residues in Protein Data Bank (.pdb) format.
 
-  -o <path>                   Path to the output directory. A sub-directory will be created for the
-                              current run. If the sub-directory already exists and pore-ID is run,
-                              its content will get deleted!
+**Result directory [-o \<path>]:**   Directory that is going to contain a sub-directory of the current PROPORES run. Output files can include files for identified pores (pseudo-PDB), their axes (pseudo-PDB) and lining residues (tab-separated), as well as versions of the input protein (PDB) withopen gates between neighbouring pores. If the sub-directory already exists and pore-ID is run, its content will get deleted!
+
+PDB and pseudo-PDB files can be visualised with PDB-viewers such as Chimera or PyMOL.
 
 ## General options
   -h, --help                  Show this help message.
