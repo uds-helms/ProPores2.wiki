@@ -75,16 +75,11 @@ The default behaviour is to output all types of pores.
 The default behaviour is to output files for axis trace and gate open.
 
 ## Axis-trace options
-  -spt <number>               Minimum area of a pore surface patch in Angstrom for it to count as a
-                              potential pore axis origin. [default: 30]
+**Surface patch threshold [-spt \<number>]:** Minimum area of a pore surface patch in for it to count as a potential pore axis origin. The unit is square Ångstrom and the default value is 30 Å².
 
-  -ts <path>                  Path to a file with information for determining the axis of a single
-                              pore/cavity. Only needed if axis trace is not run together with pore
-                              ID. [default: none]
+**Single input file [-ts \<path>]:** Path to a single axis trace input file from a previous Pore ID run with enabled "axis trace preparation". Only needed if axis trace is not run together with pore ID.
 
-  -td <path>                  Path to a directory with file(s) with information for determining the
-                              axis of a single pore/cavity each. Only needed if axis trace is not
-                              run together with pore ID. [default: none]
+**Input directory [-td \<path>]:** Path to a directory with one or more axis trace input files from a previous Pore ID run with enabled "axis trace preparation". Only needed if axis trace is not run together with pore ID.
 
 ## Gate-open options
   -ct <decimal>               Van der Waals radius overlap tolerance (clash tolerance) for rotamer
