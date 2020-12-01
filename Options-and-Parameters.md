@@ -51,9 +51,9 @@ At least one of these is required for execution on the command line.
                               'classical' amino acids) from ATOM records. HETATM records are
                               unaffected by this setting. [default: false]
 ## Pore-ID options
-**Resolution [-b  &ltdecimal>]:** Pore ID places the protein on a 3D grid. The resolution specifies the length of a single grid box. The smaller the resolution value, the more fine-grained the computed pores, but also the potentially longer the required runtime. The unit is Ångström and the default value is 1.0 Å.
+**Resolution [-b  \<decimal>]:** Pore ID places the protein on a 3D grid. The resolution specifies the length of a single grid box. The smaller the resolution value, the more fine-grained the computed pores, but also the potentially longer the required runtime. The unit is Ångström and the default value is 1.0 Å.
 
-  -s <decimal>                Solvent radius in Angstrom. [default: 1.2]
+**Solvent radius [-s \<decimal>]:**  To identify pores on the surface, Pore ID checks if enclosed areas in the protein are accessible for the surrounding solvent, i.e. water molecules with a radius of 1.4 Å. If the value is increased, hollow areas in the protein must also be accessible for these larger molecules to be classified as pores and not cavities. The unit is Ångström and the default value is 1.2 Å.
 
   -p <decimal>                Probe radius in Angstrom. The higher the value, the deeper pore
                               regions have to be on the protein surface. [default: 1.4]
