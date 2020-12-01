@@ -1,8 +1,8 @@
 1. [Introduction](https://github.com/uds-helms/PROPORES/wiki)
 2. Installation
-   * Linux
+   * [Linux](https://github.com/uds-helms/PROPORES/wiki/Installation:-Linux)
    * MacOS
-   * Windows
+   * [Windows](https://github.com/uds-helms/PROPORES/wiki/Installation:-Windows)
 3. Running PROPORES
    * Command Line
    * Graphical User Interface
