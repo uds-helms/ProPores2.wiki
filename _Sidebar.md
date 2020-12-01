@@ -1,4 +1,4 @@
-1. [Introduction](https://github.com/uds-helms/PROPORES/wiki/Introduction)
+1. [Introduction](https://github.com/uds-helms/PROPORES/wiki)
 2. Installation
    * Linux
    * MacOS
