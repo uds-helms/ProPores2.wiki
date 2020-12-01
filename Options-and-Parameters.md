@@ -1,3 +1,5 @@
+Here you can find more information on parameters and options available on the [command line](https://github.com/uds-helms/PROPORES/wiki/Command-Line) and in the [graphical user interface](https://github.com/uds-helms/PROPORES/wiki/Graphical-User-Interface).
+
 ## Run Commands
 At least one of these is required for execution on the command line.
 
