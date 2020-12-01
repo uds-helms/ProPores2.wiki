@@ -6,3 +6,5 @@
 3. Running PROPORES
    * Command Line
    * Graphical User Interface
+   * Options and Parameters
+4. Problem Solving
