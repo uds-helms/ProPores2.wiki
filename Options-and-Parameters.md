@@ -1,0 +1,136 @@
+## Run Commands
+At least one of these is required for execution on the command line.
+
+**pore-id:** Identifies all pores in a given protein PDB file, and for each pore generates a tab-separated file with lining residues and a pseudo PDB file with the empty space within the pore. The pseudo PDB file can be used for visualising the pore together with the protein.
+
+**axis-trace:** Run pore/cavity axis determination.
+
+**gate-open:** Run gate-open for neighbouring pores/cavities.
+
+## Required
+  -i <path>                   Path to the input PDB file.
+
+  -o <path>                   Path to the output directory. A sub-directory will be created for the
+                              current run. If the sub-directory already exists and pore-ID is run,
+                              its content will get deleted!
+
+## General options
+  -h, --help                  Show this help message.
+
+  --name <string>             Name for the output sub-directory and all output files. [default: PDB
+                              name]
+
+  --h-atom <number>           Filter H atoms in the PDB:
+
+                              0: keep all H atoms
+
+                              1: remove all H atoms
+
+                              2: remove only H atoms in ATOM records
+
+                              3: remove only H atoms in HETATM records
+
+                              [default: keep all H atoms]
+
+  --hetero <number>           Filter HETATM records in the PDB:
+
+                              0: keep all hetero atoms
+
+                              1: remove all hetero atoms
+
+                              2: remove all hetero atoms except dummy atoms
+
+                              3: remove only dummy hetero atoms
+
+                              [default: keep all hetero atoms]
+
+  --keep-alternative          Load alternative locations of atoms in addition to the primary
+                              location. [default: false]
+
+  --skip-non-std-amino-acids  Do not load atoms of non-standard residues (= not one of the 20
+                              'classical' amino acids) from ATOM records. HETATM records are
+                              unaffected by this setting. [default: false]
+## Pore-ID options
+  -b <decimal>                Grid box length in Angstrom (= resolution). [default: 1.0]
+
+  -s <decimal>                Solvent radius in Angstrom. [default: 1.2]
+
+  -p <decimal>                Probe radius in Angstrom. The higher the value, the deeper pore
+                              regions have to be on the protein surface. [default: 1.4]
+
+  -v <decimal>                Volume threshold for pores/cavities in cubic Angstrom. [default: 50]
+
+  --mode <number>             Computation mode for pore identification:
+
+                              0: autodetect
+
+                              1: ray trace, which is faster for smaller proteins or larger grid box
+                              lengths, but comes with increased RAM usage.
+
+                              2: standalone, which has a low RAM usage but can be potentially a lot
+                              slower
+
+                              [default: autodetect]
+
+  --pore-filter <number>      Generate output and analysis for
+
+                              0: pores and cavities
+
+                              1: only pores
+
+                              2: only cavities
+
+                              [default: all]
+
+  --preparation <number>      Output files that can later be used for
+
+                              0: axis-trace and gate-open
+
+                              1: only axis-trace
+
+                              2: only gate-open
+
+                              3: no preparation
+
+                              [default: axis-trace and gate-open]
+
+## Axis-trace options
+  -spt <number>               Minimum area of a pore surface patch in Angstrom for it to count as a
+                              potential pore axis origin. [default: 30]
+
+  -ts <path>                  Path to a file with information for determining the axis of a single
+                              pore/cavity. Only needed if axis trace is not run together with pore
+                              ID. [default: none]
+
+  -td <path>                  Path to a directory with file(s) with information for determining the
+                              axis of a single pore/cavity each. Only needed if axis trace is not
+                              run together with pore ID. [default: none]
+
+## Gate-open options
+  -ct <decimal>               Van der Waals radius overlap tolerance (clash tolerance) for rotamer
+                              generation in Angstrom. Lowering the clash tolerance can substantially
+                              speed up the gate-open runtime, but too low values can also eliminate
+                              all potential rotamers. [default: 0.75]
+
+  -gs <path>                  Path to a file with information for opening the gate between a single
+                              pair of two pores/cavities. Only needed if gate-open is not run
+                              together with pore ID. [default: none]
+
+  -gd <path>                  Path to a directory with file(s) with information for opening the gate
+                              between a single pair of two pores/cavities. Only needed if gate-open
+                              is not run together with pore ID. [default: none]
+
+  --rotamers <path>           Custom path to the rotamer library. [default: none]
+
+  --difficulty <number>       Filter gates by their (potential) difficulty
+
+                              0: try to open all gates
+
+                              1: skip very time intensive gates
+
+                              2: skip potentially time intensive gates
+
+                              [default: try top open all gates]
+
+  --re-estimate               Re-estimate the difficulty after rotamers have been checked for
+                              collisions before applying the difficulty threshold. [default: false]
