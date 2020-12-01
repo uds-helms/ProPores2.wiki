@@ -21,3 +21,5 @@ The final step is to create the executable `propores.exe` in the PROPORES folder
    cmake --build build --config Release --target install
    if exist "build\" rmdir /Q /S build
    ```
+
+### Step 5: Install Python 3 (Optional)
