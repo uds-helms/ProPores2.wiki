@@ -4,7 +4,7 @@
    * MacOS
    * [Windows](https://github.com/uds-helms/PROPORES/wiki/Installation:-Windows)
 3. Running PROPORES
-   * Command Line
+   * [Command Line](https://github.com/uds-helms/PROPORES/wiki/Command-Line)
    * Graphical User Interface
    * Options and Parameters
 4. Problem Solving
