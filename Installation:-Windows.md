@@ -23,3 +23,10 @@ The final step is to create the executable `propores.exe` in the PROPORES folder
    ```
 
 ### Step 5: Install Python 3 (Optional)
+If you want to use batch processing, install Python3 with the package `pyyaml`. 
+
+1. Download the newest [Python 3 installer for Windows](https://www.python.org/downloads/windows/).
+
+2. In the installer, make sure to select `Add Python to PATH` and then follow the standard installation (`Install Now`). If you choose a custom installation, make sure that `pip` is included in the installation.
+
+3. Open the Command Prompt or PowerShell, e.g. via the search bar in the Windows taskbar, and execute the following command: `pip3 install pyyaml`
