@@ -10,7 +10,7 @@ Download this repository as a ZIP file and extract it to a location of your choi
 ### Step 4: Compile PROPORES
 The final step is to create the executable `propores.exe` in the PROPORES folder. Open the PROPORES folder where you have extracted or cloned PROPORES. There are three ways of compiling PROPORES, if one of them does not work, try one of the others:
 
-**Option 1:** Simply double-clicking `install_windows.bat`. 
+**Option 1:** Simply double-click `install_windows.bat`. 
 
 **Option 2:** Right-click on `install_windows.bat` and select `Run as administrator`. 
 
