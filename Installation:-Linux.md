@@ -20,18 +20,20 @@ Install CMake 3.13 or newer, or update an existing CMake if necessary. [CMake.or
 Download this repository as a ZIP file and extract it to a location of your choice, or use Git to clone the repository.
 
 ### Step 4: Install PROPORES
-Open the PROPORES folder in the terminal and run 
-   ```
-   sh install_linux_macOS.sh
-   ```
-   This creates the executable `propores` in the PROPORES folder.
+The final step is to create the `propores` executable in the PROPORES folder. If the `build/` directory already exists, remove it. Then execute the following commands in the PROPORES directory:
+```
+mkdir build/
+cmake -S . -B build/
+cmake --build build/ --config Release --target install
+chmod +x propores
+```
 
 ### Step 5: Install Python 3 (Optional)
-If you want to use the user interface, install Python3 with the packages `tkinter` and `pyyaml`. Open the PROPORES folder in the terminal and run
+If you want to use the graphical user interface or use batch processing, install Python3 with the packages `tkinter` and `pyyaml`. To do so, 
    ```
-   sh install_python_ubuntu_debian.sh
-   ```
-   or
-   ```
-   install_python_macOS.sh
+   sudo apt-get update
+   sudo apt-get install python3
+   sudo apt-get install python3-tk
+   sudo apt-get install python3-pip
+   pip3 install pyyaml
    ```
