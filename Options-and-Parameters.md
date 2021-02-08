@@ -1,4 +1,4 @@
-Here you can find more information on parameters and options available on the [command line](https://github.com/uds-helms/ProPores2/wiki/Command-Line) and in the [graphical user interface](https://github.com/uds-helms/ProPores2/wiki/Graphical-User-Interface).
+Here you can find more information on parameters and options available on the [command line](https://github.com/uds-helms/ProPores2/wiki/Command-Line), in the [graphical user interface](https://github.com/uds-helms/ProPores2/wiki/Graphical-User-Interface) and on the [web service](https://service.bioinformatik.uni-saarland.de/propores).
 
 ## Run Commands
 At least one of these is required for execution on the command line.
