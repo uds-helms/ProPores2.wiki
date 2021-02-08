@@ -16,11 +16,11 @@ Some older Ubuntu long-term support versions, e.g. Ubuntu 18.04 LTS, do not prov
 ### Step 2: Install CMake
 Install CMake 3.13 or newer, or update an existing CMake if necessary. [CMake.org provides a guide for installing CMake on your computer.](https://cmake.org/install)
 
-### Step 3: Download PROPORES
+### Step 3: Download ProPores2
 Download this repository as a ZIP file and extract it to a location of your choice, or use Git to clone the repository.
 
-### Step 4: Install PROPORES
-The final step is to create the `propores` executable in the PROPORES folder. If the `build/` directory already exists, remove it. Then execute the following commands in the PROPORES directory:
+### Step 4: Install ProPores2
+The final step is to create the `propores` executable in the ProPores2 folder. If the `build/` directory already exists, remove it. Then execute the following commands in the ProPores2 directory:
 ```
 mkdir build/
 cmake -S . -B build/
