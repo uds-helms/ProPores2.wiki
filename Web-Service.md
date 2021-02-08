@@ -1,0 +1,1 @@
+ProPores2 is available as a free web service with integrated viewer at: https://service.bioinformatik.uni-saarland.de/propores
