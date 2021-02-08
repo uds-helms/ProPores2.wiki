@@ -1,4 +1,4 @@
-Here you can find more information on parameters and options available on the [command line](https://github.com/uds-helms/PROPORES/wiki/Command-Line) and in the [graphical user interface](https://github.com/uds-helms/PROPORES/wiki/Graphical-User-Interface).
+Here you can find more information on parameters and options available on the [command line](https://github.com/uds-helms/ProPores2/wiki/Command-Line) and in the [graphical user interface](https://github.com/uds-helms/ProPores2/wiki/Graphical-User-Interface).
 
 ## Run Commands
 At least one of these is required for execution on the command line.
@@ -12,7 +12,7 @@ At least one of these is required for execution on the command line.
 ## Required
 **PDB input file [-i \<path>]:**  Required file with protein information such as IDs, names and coordinates of atoms and residues in Protein Data Bank (.pdb) format.
 
-**Result directory [-o \<path>]:**   Directory that is going to contain a sub-directory of the current PROPORES run. Output files can include files for identified pores (pseudo-PDB), their axes (pseudo-PDB) and lining residues (tab-separated), as well as versions of the input protein (PDB) withopen gates between neighbouring pores. If the sub-directory already exists and pore-ID is run, its content will get deleted!
+**Result directory [-o \<path>]:**   Directory that is going to contain a sub-directory of the current ProPores2 run. Output files can include files for identified pores (pseudo-PDB), their axes (pseudo-PDB) and lining residues (tab-separated), as well as versions of the input protein (PDB) withopen gates between neighbouring pores. If the sub-directory already exists and pore-ID is run, its content will get deleted!
 
 PDB and pseudo-PDB files can be visualised with PDB-viewers such as Chimera or PyMOL.
 
@@ -90,7 +90,7 @@ The default behaviour is to output files for axis trace and gate open.
 
 **Input directory [-gd \<path>]:** Path to a directory with one or more gate open input files from a previous Pore ID run with enabled "gate opening preparation". Only needed if gate-open is not run together with pore ID.
 
-**Rotamer library [--rotamers \<path>]:** Running gate opening requires a library of viable rotamer conformations for each standard amino acid. PROPORES comes with a rotamer library that it will try to automatically load. This settings can be used to set the path manually, in case the library was saved in a different location or was renamed, or PROPORES is unable to find it for other reasons.
+**Rotamer library [--rotamers \<path>]:** Running gate opening requires a library of viable rotamer conformations for each standard amino acid. ProPores2 comes with a rotamer library that it will try to automatically load. This settings can be used to set the path manually, in case the library was saved in a different location or was renamed, or ProPores2 is unable to find it for other reasons.
 
 **Gate difficulty [--difficulty \<number>]:** Some amino acids only have a small number of possible rotamers, while others have over 10,000. Depending on the number of residues in the gate and the number of possible rotamers of each gate residue, opening the gate can be very fast or take a long time. This setting allows to skip gates that are likely to take a long time to compute.
 ```
