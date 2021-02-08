@@ -12,4 +12,4 @@ The approach was designed by Po-Hsien Lee and published as:
 
 >Lee, PH, Helms, V (2012). Identifying continuous pores in protein structures with PROPORES by computational repositioning of gating residues. Proteins, 80, 2:421-32. https://www.ncbi.nlm.nih.gov/pubmed/22095919
 
-The original version was implemented by Po-Hsien Lee (2011) in Perl. PROPORES 2.0 is a faster and more memory-efficient C++ implementation by Markus Hollander and Moomal Aziz.
+The original version was implemented by Po-Hsien Lee (2011) in Perl. ProPores2 is a faster and more memory-efficient C++ implementation by Markus Hollander and Moomal Aziz.
