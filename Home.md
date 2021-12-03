@@ -7,9 +7,13 @@ ProPores2 is a C++ command line tool for analysing pores (and cavities) in prote
 
 **Gate Opening:** Rotates the shared lining residues of two neighbouring pores in an effort to open the gate between them as much as possible. The result is a PDB file of the entire protein with the rotated residues.
 
-## Attribution
+## Citation
+
+>Hollander, M., Rasp, D., Aziz, M., Helms, V. (2021). ProPores2: Web Service and Stand-Alone Tool for Identifying, Manipulating, and Visualizing Pores in Protein Structures. Journal of Chemical Information and Modeling 2021 61 (4), 1555-1559. DOI: 10.1021/acs.jcim.1c00154. https://pubs.acs.org/doi/10.1021/acs.jcim.1c00154
+
+## Previous Publication
 The approach was designed by Po-Hsien Lee and published as:
 
->Lee, PH, Helms, V (2012). Identifying continuous pores in protein structures with PROPORES by computational repositioning of gating residues. Proteins, 80, 2:421-32. https://www.ncbi.nlm.nih.gov/pubmed/22095919
+>Lee, P.H., Helms, V. (2012). Identifying continuous pores in protein structures with PROPORES by computational repositioning of gating residues. Proteins, 80, 2:421-32. https://www.ncbi.nlm.nih.gov/pubmed/22095919
 
 The original version was implemented by Po-Hsien Lee (2011) in Perl. ProPores2 is a faster and more memory-efficient C++ implementation by Markus Hollander and Moomal Aziz.
